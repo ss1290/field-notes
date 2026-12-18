@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "name": "Field Notes",
+    "slug": "field-notes",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "plugins": ["expo-asset"]
+  }
+}
